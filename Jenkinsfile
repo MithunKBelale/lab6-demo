@@ -10,7 +10,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/MithunKBelale/practice-lab6.git'
+                git 'https://github.com/MithunKBelale/lab6-demo.git'
             }
         }
 
